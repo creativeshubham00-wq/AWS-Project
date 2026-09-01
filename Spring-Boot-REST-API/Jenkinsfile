@@ -6,7 +6,7 @@ pipeline {
     }
 
     environment {
-    REMOTE_HOST = "172.31.19.163"   // private IP, not public
+    REMOTE_HOST = "172.31.25.110"   // private IP, not public
     REMOTE_USER = "ec2-user"
     JAR_NAME    = "Spring-Boot-REST-API-0.0.1-SNAPSHOT.jar"
     }
@@ -14,7 +14,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/VedantKadam1105/vibecoding-backend.git'
+                git branch: 'master', url: 'https://github.com/creativeshubham00-wq/AWS-Project.git'
             }
         }
 
